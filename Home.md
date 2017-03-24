@@ -1,7 +1,7 @@
 # Kerbal Space Program
 # SIROCCO REUSABLE* LIFTER FAMILY
 ### * - VTVL (Vertical Take-Off and Vertical Landing), powered by kOS
-
+![SIROCCO I Poster](https://github.com/nefirma/KSP/blob/master/SIROCCO-I.jpg)
 Sirocco is a two stages lifter with re-usable booster (first stage).  
 
 Sirocco family use Russian engines from RealEngines mod pack and come in various versions:
